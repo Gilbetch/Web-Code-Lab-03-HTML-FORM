@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1><center>Employee Details</center></h1>
+        <table style="margin: auto;">
+            <tr>
+                <td>
+                    <h3>01. Personal Information</h3>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <form action="">
+                        <label for="Efname">Employee Name</label><br>
+                        <input type="text" id="Efname" placeholder="First Name" required><br>
+           
+                    </form>
+                </td>
+                 <td>
+                <form action="">
+                        <label for="Elname">Last Name</label><br>
+                        <input type="text" id="Elname" placeholder="Last Name" required><br>
+                    </form>
+            </td>
+            </tr>
+            <tr>
+                <td>
+                <label for="Sdate">Starting Date</label><br>
+                <input type="date" placeholder="DD/MM/YY" id="Sdate">
+                </td>
+                <td>
+                    <label for="Bdate">Birth Date</label><br>
+                    <input type="date" placeholder="DD/MM/YY" id="Bdate">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                <form>
+        <label for="Etype">Employee Type</label> <br>
+        <select name="lang" id="Etype" placeholder="Select">
+            <option value="c">Select</option>
+            <option value="java"> JAVA</option>
+            <option value="python">Python</option>
+            <option value="php">PHP</option>
+        </select>
+    </form>
+    </td>
+    <td>
+        <label for="Gender">Gender</label>
+         <form>
+            <input type="radio" id="male" name="gender" value="HTML">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="CSS" checked>
+        <label for="female">Female</label>
+        </form>
+    </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Position">Position</label><br>
+                    <input type="text" placeholder="Position" id="Position">
+                </td>
+            </tr>
+
+
+
+        </table>
+
+
+        <table style="margin: auto;">
+            <tr>
+                <td>
+                    <h3>02. Location</h3>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                <label for="City">City</label><br>
+                <input type="text" placeholder="City" id="City">
+                </td>
+                <td>
+                    <label for="State">State</label><br>
+                    <input type="text" placeholder="State" id="State">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="ZIP">ZIP</label><br>
+                    <input type="text" placeholder="ZIP" id="ZIP">
+                </td>
+                <td>
+                    <form>
+                        <label for="Address">Address</label><br>
+            <textarea name="Address" rows="10" cols="30"></textarea>
+            <br>
+        </form>
+                </td>
+            </tr>
+        </table>
+
+        <table style="margin: auto;">
+            <tr>
+                <td>
+            <h3>03. Contact Information</h3>
+            </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Phone">Phone</label><br>
+                    <input type="text" placeholder="Phone" id="Phone">
+                </td>
+                <td>
+                    <label for="Email">Email</label><br>
+                    <input type="text" placeholder="Email" id="Email">
+                </td>
+            </tr>
+            <tr>
+                <th colspan="2">
+                <input type="submit" name="Register" id="Register">
+                </th>
+            </tr>
+        </table>
+
+        
+    </body>
+</html>
